@@ -1,0 +1,58 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, #root{
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.timerWrapper{
+  width: min(50vh, 50vw);
+  aspect-ratio: 1 / 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  transform: rotate(0deg);
+}
+
+.rotateWrapper{
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  position: absolute;
+  border-radius: 50%;
+  transition: transform 1s linear;
+  border: 1px solid black;
+}
+
+.rotateWrapper>div{
+  width: 30px;
+  aspect-ratio: 1 / 1;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.loadingStripe{
+  border: 1px solid black;
+  width: min(80vw, 80vh);
+  height: 20px;
+  margin-top: 20px;
+
+  >div{
+    background: red;
+    height: 100%;
+    transition: width 1s linear;
+  }
+}
